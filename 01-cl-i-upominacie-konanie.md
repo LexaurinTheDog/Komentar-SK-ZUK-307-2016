@@ -32,6 +32,13 @@ Centralizácia súvisí s elektronickou povahou konania. Návrhy sa podávajú v
 
 Na príslušnosť nadväzuje § 15 ods. 4 písm. a): počas upomínacieho konania sa neprihliada na námietku miestnej, vecnej ani kauzálnej príslušnosti. Žalovaný teda nemôže úspešne namietať, že o platobnom rozkaze má rozhodovať iný súd; otázka príslušnosti sa môže prejaviť až po postúpení veci podľa § 10 alebo § 14 (§ 15 ods. 5).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Ndc/10/2018](https://www.nsud.sk/data/att/e1a/539868.185778.pdf) — 23. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Ndc-10-2018.md)
+  > „Žalobca založil svojou žalobou kauzálnu miestnu príslušnosť podľa ustanovenia § 2 zákona č. 307/2016 Z.z. o upomínacom konaní, ktorú nie je možné zmeniť, došlo by k nedovolenému obchádzaniu zákonného ustanovenia a tiež k neopodstatnenému odopretiu práva na zákonného sudcu. Zákonodarca určil kauzálnu príslušnosť najmä z dôvodu hospodárnosti, rýchlosti a efektívnosti konania a tým vylúčil akúkoľvek delegáciu na iný vecne a miestne príslušný súd, aj keby to odôvodňovala osobná, zdravotná, sociálna či finančná situácia strán sporu.“
+- *NS SR* [2Ndc/1/2018](https://www.nsud.sk/data/att/0ce/549561.bdd915.pdf) — 29. 3. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndc-1-2018.md)
+  > „Tento návrh však nemá formu štandardizovaného elektronického formulára určeného pre upomínacie konanie, nebol doručený do elektronickej schránky súdu príslušného pre upomínacie konanie, a naviac z jeho obsahu vyplýva, že žalobkyňa sa domáha vydania platobného rozkazu v zmysle všeobecných ustanovení Civilného sporového poriadku o platobnom rozkaze. Za daného stavu podaním návrhu na vydanie platobného rozkazu nebolo začaté upomínacie konanie v zmysle zákona č. 307/2016 Z.z. a preto nemohlo dôjsť k založeniu kauzálnej príslušnosti súdu pre upomínacie konanie - Okresného súdu Banská Bystrica.“
+
 ### § 3 — Začatie konania
 
 **Znenie predpisu:**
@@ -93,6 +100,12 @@ Odsek 6 dopĺňa formálne dôvody neprípustnosti: návrh nebol podaný elektro
 Neprípustný návrh súd odmietne (§ 6 ods. 1 písm. a)); odmietnutie však nebráni opätovnému uplatneniu nároku (§ 6 ods. 3).
 
 Príklad: Úverová spoločnosť žiada od spotrebiteľa zaplatenie dlžnej splátky, spotrebiteľa však naposledy vyzvala na zaplatenie pred piatimi mesiacmi. Návrh je neprípustný podľa § 3 ods. 5 písm. d); veriteľ musí najprv spotrebiteľa opätovne vyzvať, alebo uplatniť nárok žalobou podľa Civilného sporového poriadku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/126/2023](https://obcan.justice.sk/content/public/item/43498976-be5c-4663-b1ef-c4c81fa0eb30) — 25. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-126-2023.md)
+  > „Toto vyhlásenie v spojení s uvedením identifikačného čísla pre DPH v návrhu na vydanie platobného rozkazu je potrebné považovať za rovnocenné tvrdeniu, že je platiteľkou DPH. Ak súd prvej inštancie (napriek tomu, že toto tvrdenie žalovaní nerozporovali) mal pochybnosti o tejto skutočnosti, mohol si buď sám overiť platnosť registrácii pre DPH v evidencii Finančnej správy Slovenskej republiky, alebo požiadať žalobkyňu o doplnenie skutkových tvrdení (§ 150 ods. 2 CSP).“
+  *Poznámka:* Ide o vyhlásenie žalobcu o uvedení nároku v kontrolnom výkaze DPH podľa § 3 ods. 5 v znení účinnom do 31. 10. 2022, ktorému zodpovedá súčasný § 3 ods. 4.
 
 ### § 4 — Náležitosti návrhu
 
@@ -239,6 +252,13 @@ Odsek 4 vyžaduje doručenie žalovanému do vlastných rúk a výslovne vyluču
 
 Príklad: Žalovaný – fyzická osoba – nemá aktivovanú elektronickú schránku. Súd zašle platobný rozkaz na adresu z návrhu, zásielka sa vráti s poznámkou „adresát neznámy“. Súd zistí v registri, ktorý má k dispozícii, novú adresu a doručuje na ňu; ak ani tam nebude možné doručiť do vlastných rúk, postupuje podľa § 10.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Ndc/42/2023](https://obcan.justice.sk/content/public/item/0ec30dc8-573f-4385-97ee-94213411bf5c) — 2. 8. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Ndc-42-2023.md)
+  > „Z obsahu spisu pritom nie je zrejmé, či sa súd zaoberal otázkou posúdenia účinkov doručenia, resp. nedoručenia platobného rozkazu, nakoľko z koncepcie zákona č. 307/2016 Z. z. možno vyvodiť, že jedine Okresný súd Banská Bystrica v upomínacom konaní môže posúdiť či bol vydaný platobný rozkaz doručení žalovanému do vlastných rúk.“
+  >
+  > „Postúpenie sporu Okresným súdom Banská Bystrica je preto predčasné.“
+
 ### § 10 — Nedoručenie platobného rozkazu žalovanému
 
 **Znenie predpisu:**
@@ -262,6 +282,12 @@ Odsek 3 upravuje postup, ak žalobca návrh na pokračovanie včas podá. Platob
 Odsek 4 rieši procesné spoločenstvo na strane žalovaných: ak sa platobný rozkaz nepodarilo doručiť len niektorým zo žalovaných, následky podľa odsekov 2 a 3 sa uplatnia len voči nim. Voči ostatným, ktorým bol doručený, konanie pokračuje bežným spôsobom (odpor, prípadne nadobudnutie účinkov právoplatného rozsudku).
 
 Príklad: Platobný rozkaz bol doručený jednému z dvoch ručiteľov, druhému nie. Ak žalobca do 15 dní nenavrhne pokračovanie, platobný rozkaz sa voči nedoručenému ručiteľovi zruší a konanie voči nemu zastaví; voči ručiteľovi, ktorému bol doručený, platobný rozkaz zostáva a ak nepodá odpor, nadobudne účinky právoplatného rozsudku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Ndc/42/2023](https://obcan.justice.sk/content/public/item/0ec30dc8-573f-4385-97ee-94213411bf5c) — 2. 8. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Ndc-42-2023.md)
+  > „V prípade, ak príslušný súd zistí, že neboli splnené podmienky na postúpenie spisu súdu príslušnému na prejednanie daného sporu v zmysle Civilného sporového poriadku, t.j. Okresnému súdu Poprad, bude jeho povinnosťou založiť do súdneho spisu úradný záznam o zistených skutočnostiach, poprípade potvrdenie o šetrení vzniknutej situácie cez dostupné doručovacie prostriedky a ďalej vyznačiť právoplatnosť a vykonateľnosť na vydanom platobnom rozkaze. V opačnom prípade po zažurnalizovaní vyhotoveného úradného záznamu o zistených skutočnostiach ohľadom doručovania písomností, opätovne zvoliť postup v zmysle § 10 ods. 3 zákona č. 307/2016 Z. z.“
+  *Poznámka:* Ide o pokyn upomínaciemu súdu preveriť, či bol platobný rozkaz žalovanému skutočne doručený do vlastných rúk, skôr než vec postúpi podľa § 10 ods. 3.
 
 ### § 11 — Odpor a sťažnosť proti náhrade trov konania
 
@@ -301,6 +327,13 @@ Odsek 7 umožňuje napadnúť samostatne výrok o náhrade trov sťažnosťou. A
 
 Príklad: Odberateľ – platiteľ DPH – faktúru dodávateľa zahrnul do kontrolného výkazu, v odpore však len uvedie, že „s nárokom nesúhlasí“. Takýto odpor nie je vecne odôvodnený (§ 11 ods. 4) a súd ho odmietne podľa § 12 ods. 1 písm. d); platobný rozkaz tak nadobudne účinky právoplatného rozsudku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Ndob/13/2020](https://www.nsud.sk/data/att/351/508963.33252b.pdf) — 30. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Ndob-13-2020.md)
+  > „S poukazom na vyššie uvedené zákonné ustanovenia Najvyšší súd Slovenskej republiky uvádza, že odpor proti platobnému rozkazu tak možno podať v listinnej podobe alebo elektronickými prostriedkami prostredníctvom na to určeného elektronického formulára, ktorý musí byť autorizovaný podľa osobitného predpisu. Preto ak si žalovaný zvolil elektronický spôsob podania odporu, zákon vyžaduje jeho podanie prostredníctvom na to určeného elektronického formulára, o ktorej skutočnosti bol žalovaný v platobnom rozkaze súčasne poučený.“
+  >
+  > „Keďže podaný odpor nespĺňal náležitosti podľa § 11 ods. 2 zákona č. 307/2016 Z. z., nebol pre jeho vecné prejednanie príslušný súd podľa C. s. p., ale súd príslušný podľa § 2 zákona č. 307/2016 Z. z.“
+
 ### § 12 — Odmietnutie odporu
 
 **Znenie predpisu:**
@@ -338,6 +371,18 @@ Odsek 4 ukladá súdu pred rozhodnutím vyžiadať si súčinnosť príslušnéh
 Proti uzneseniu o odmietnutí odporu je prípustná sťažnosť (odsek 5). Ak sa sťažnosti nevyhovie, odmietnutím odporu sa potvrdzuje, že platobný rozkaz nebol zrušený.
 
 Príklad: Spotrebiteľ v odpore napíše, že tovar mu nebol nikdy dodaný. Hoci odpor neobsahuje dôkazy ani právnu argumentáciu, pri miernejšom posudzovaní podľa § 12 ods. 3 je vecne odôvodnený, pretože uvádza konkrétnu skutkovú námietku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Ndc/54/2023](https://obcan.justice.sk/content/public/item/88c37122-919b-4fd9-bb5f-38cdd3fa7f9b) — 30. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-54-2023.md)
+  > „Koncepcia zákona č. 307/2016 Z. z. vychádza z toho, že jedine súd v upomínacom konaní môže rozhodnúť o odpore podanom neoprávnenou osobou“
+  >
+  > „V prípade, ak nerozhodne o odmietnutí odporu, Okresný súd Banská Bystrica pripojí do súdneho spisu úradný záznam o tom, či je odpor žalovanej podaný oprávnenou osobou a či má všetky zákonom vyžadované potrebné náležitosti.“
+- *NS SR* [6Ndc/25/2024](https://obcan.justice.sk/content/public/item/c2ee5af1-055c-424e-bc5b-26661df061d1) — 24. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Ndc-25-2024.md)
+  > „Tomu logicky malo (muselo) predchádzať šetrenie zamerané na preskúmanie náležitostí odporu a predovšetkým toho, či tento bol podaný včas“
+  >
+  > „Koncepcia zákona č. 307/2016 Z. z. je pritom založená na tom, že rozhodnúť o odpore podanom oneskorene môže jedine súd v upomínacom konaní“
+  *Poznámka:* Najvyšší súd tu posudzoval postúpenie veci z upomínacieho konania bez toho, aby upomínací súd preskúmal včasnosť odporu.
 
 ### § 13 — Žiadosť o povolenie plnenia v splátkach
 
@@ -403,6 +448,15 @@ Odsek 3 upravuje včasný návrh na pokračovanie: súd postúpi vec do piatich 
 
 Príklad: Žalovaný podá vecne odôvodnený odpor, v ktorom tvrdí, že dodávka bola vadná. Žalobca usúdi, že spor by bol dlhý a nákladný, a pokračovanie nenavrhne. Konanie sa zastaví a žalovaný môže navrhnúť, aby mu súd priznal náhradu trov, ktoré mu vznikli v súvislosti s odporom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Ndc/16/2025](https://obcan.justice.sk/content/public/item/352d1588-ec80-4d4d-be76-8c24b6db2b0a) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-16-2025.md)
+  > „Najvyšší súd konštatuje, že následná námietka Mestského súdu Košice týkajúca sa nesprávneho postupu pri doručovaní platobného rozkazu žalovanej, po uplatnení procesného postupu podľa § 14 ods. 1 a 3 zákona č. 307/2016 Z. z. Okresným súdom Banská Bystrica, už nemá právnu relevanciu. Upomínacie konanie sa skončilo a vec bola na návrh žalobcu postúpená na súd príslušný na prejednanie veci podľa CSP. Platobný rozkaz bol ex lege zrušený, nie je možné pristúpiť k jeho (opätovnému) doručovaniu žalovanej. Opačný výklad by znamenal aj popretie účelu upomínacieho konania, ktoré si kladie za cieľ hlavne zabezpečiť rýchle a efektívne konania o veľkom množstve podávaných návrhov na vydanie platobných rozkazov zameraných na uspokojovanie peňažných pohľadávok žalobcov.“
+- *NS SR* [1Ndc/30/2023](https://obcan.justice.sk/content/public/item/4cc722d8-bc2f-4215-b652-4640ecf205bd) — 25. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndc-30-2023.md)
+  > „Spochybňovanie procesného postupu, či domáhanie sa vydania určitého súdneho rozhodnutia v upomínacom konaní nie je námietkou ohľadom súdnej príslušnosti, ale výhradou k spôsobu, akým bola vec sama v takom konaní prerokovaná. Nesúhlas s postúpením veci z upomínacieho konania môže súd uplatniť vo vzťahu k nedostatku vlastnej príslušnosti, netýka sa však postupu, akým súd realizoval kauzálnu príslušnosť v upomínacom konaní.“
+  >
+  > „V danom prípade upomínacie konanie skončilo a vec bola na návrh žalobkyne postúpená na to príslušnému súdu podľa § 13 CSP. Takto založená (i nespochybnená) príslušnosť (všeobecná miestna príslušnosť žalovaného) naďalej trvá až do skončenia konania.“
+
 ### § 15 — Spoločné ustanovenia
 
 **Znenie predpisu:**
@@ -458,3 +512,9 @@ Podľa odseku 5 sa tieto návrhy nestrácajú definitívne: rozhodne o nich súd
 Odsek 6 zjednodušuje rozhodovanie o sťažnosti: ak jej sudca vyhovie v plnom rozsahu, rozhodnutie nemusí obsahovať odôvodnenie. Odsek 7 ukladá zverejňovať formuláre a tlačivá na webovom sídle Ministerstva spravodlivosti Slovenskej republiky; to je nevyhnutné, keďže väčšina úkonov sa viaže na „určený elektronický formulár“ alebo „predpísané tlačivo“ (§ 4, § 5, § 11, § 13).
 
 Príklad: Žalovaný v odpore navrhne, aby súd prerušil konanie do skončenia iného sporu medzi stranami, a zároveň uplatní vzájomný nárok na náhradu škody. Upomínací súd na tieto návrhy neprihliada (§ 15 ods. 4 písm. b) a e)); posúdi ich až súd, ktorému bude vec po návrhu žalobcu na pokračovanie postúpená.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndob/8/2022](https://obcan.justice.sk/content/public/item/7ef43425-6398-48e7-98f4-58b1cc1fb4fc) — 13. 9. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-8-2022.md)
+  > „Uvedený právny názor nemá oporu v procesnom predpise, ktorým sa predmetné konanie riadi (podľa § 15 ods. 1 zákona č. 307/2016 Z. z. sa na upomínacie konanie podporne aplikuje Civilný sporový poriadok s určitými výnimkami). Z ustanovenia § 91 CSP síce vyplýva zákaz tzv. občianskeho zastúpenia strany v sporoch medzi podnikateľmi pri výkone ich podnikateľskej činnosti, avšak pre prípad porušenia uvedeného „zákazu“ zákon neustanovuje žiadnu sankciu, a to napríklad v podobe neprihliadania ex officio na úkony urobené v mene zastúpeného takýmto „nespôsobilým“ zástupcom.“
+  *Poznámka:* Najvyšší súd odmietol názor, že odpor podpísaný zástupcom bez vysokoškolského právnického vzdelania nevyvoláva procesné účinky.
