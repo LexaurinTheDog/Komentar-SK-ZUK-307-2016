@@ -107,6 +107,10 @@ Príklad: Úverová spoločnosť žiada od spotrebiteľa zaplatenie dlžnej spl�
   > „Toto vyhlásenie v spojení s uvedením identifikačného čísla pre DPH v návrhu na vydanie platobného rozkazu je potrebné považovať za rovnocenné tvrdeniu, že je platiteľkou DPH. Ak súd prvej inštancie (napriek tomu, že toto tvrdenie žalovaní nerozporovali) mal pochybnosti o tejto skutočnosti, mohol si buď sám overiť platnosť registrácii pre DPH v evidencii Finančnej správy Slovenskej republiky, alebo požiadať žalobkyňu o doplnenie skutkových tvrdení (§ 150 ods. 2 CSP).“
   *Poznámka:* Ide o vyhlásenie žalobcu o uvedení nároku v kontrolnom výkaze DPH podľa § 3 ods. 5 v znení účinnom do 31. 10. 2022, ktorému zodpovedá súčasný § 3 ods. 4.
 
+**Odsek 5 písm. b). Ktoré podmienky musí súd preskúmať?** V spore o zaplatenie dlhu zo spotrebiteľských úverov ústavný súd spojil rozsah preskúmania s tým, čo veriteľ žiadal. Pri posúdení uplatnenej sumy mal okresný súd preskúmať najmä podmienky predčasnej splatnosti, spôsob vyčíslenia istiny a úrokov a ďalšie zmluvné podmienky, ktoré mali skutočný vplyv na výšku nároku. Podstatné bolo aj to, či sa z odôvodnenia dalo zistiť, ktoré podmienky súd skúmal a prečo ich nepovažoval za neprijateľné.
+
+*ÚS SR, nález z 18. apríla 2024, [III. ÚS 42/2024-38](https://www.ustavnysud.sk/docDownload/0bb68349-5992-4e6a-88ad-c5d1a000831b), ECLI:SK:USSR:2024:3.US.42.2024.2, výroky 1 a 2 a body 4, 20 až 22 a 30 až 34.*
+
 ### § 4 — Náležitosti návrhu
 
 **Znenie predpisu:**
@@ -334,6 +338,16 @@ Príklad: Odberateľ – platiteľ DPH – faktúru dodávateľa zahrnul do kont
   >
   > „Keďže podaný odpor nespĺňal náležitosti podľa § 11 ods. 2 zákona č. 307/2016 Z. z., nebol pre jeho vecné prejednanie príslušný súd podľa C. s. p., ale súd príslušný podľa § 2 zákona č. 307/2016 Z. z.“
 
+**Odsek 2. Voľba spôsobu podania odporu.** Ústavný súd pri posudzovaní námietky prílišného formalizmu zohľadnil, že žalovaný mohol odpor podať písomne v podateľni alebo poštou. Keď si zvolil elektronické podanie, musel použiť určený formulár. Platobný rozkaz obsahoval poučenie o spôsobe podania aj o následkoch jeho nedodržania.
+
+*ÚS SR, uznesenie z 3. septembra 2024, [I. ÚS 490/2024-12](https://www.ustavnysud.sk/docDownload/a0276015-487d-440b-a4f7-4c2d36687746), ECLI:SK:USSR:2024:1.US.490.2024.1, výrok a body 26 až 32 a 37 až 39.*
+
+**Odsek 2. Čo preskúmalo plénum.** Pri spoločnom posúdení požiadavky elektronického formulára a odmietnutia odporu podľa § 12 ods. 1 písm. c) plénum návrhu okresného súdu nevyhovelo. Za legitímne považovalo sprehľadnenie a zrýchlenie konania aj porovnateľné podmienky elektronickej komunikácie oboch strán. Pri posúdení primeranosti obmedzenia prístupu k súdu zavážila možnosť podať odpor listinne, poučenie v platobnom rozkaze o spôsobe podania a následkoch chýb aj dostupnosť formulárov.
+
+*ÚS SR, nález z 24. januára 2024, [PL. ÚS 10/2023-59](https://www.ustavnysud.sk/docDownload/416d492f-b855-4289-ac2d-09ad3572a7c9), ECLI:SK:USSR:2024:PL.US.10.2023.1, výrok 2 a body 82 až 86, 90 a 91.*
+
+**Odlišné stanoviská k výroku a odôvodneniu.** Sudca [Peter Straka](https://www.ustavnysud.sk/docDownload/7265dcfc-6ec6-474d-b004-8c1946f624df) v bode 16 zdôraznil, že aj jediná chyba pri podaní odporu môže viesť k vzniku exekučného titulu. Poukázal na možnosti opravy alebo doplnenia podaní v iných konaniach. Sudca [Robert Šorl](https://www.ustavnysud.sk/docDownload/795213ca-fd75-40b1-a0d7-91c462d31629) v bode 6 porovnal následky chyby na oboch stranách. Chybný formulár návrhu žalobcu nevedie k nezvratnej strate jeho práva, kým odmietnutie odporu berie žalovanému možnosť obrany. Podľa jeho stanoviska sa dodržanie formy dalo zabezpečiť miernejšími prostriedkami.
+
 ### § 12 — Odmietnutie odporu
 
 **Znenie predpisu:**
@@ -383,6 +397,26 @@ Príklad: Spotrebiteľ v odpore napíše, že tovar mu nebol nikdy dodaný. Hoci
   >
   > „Koncepcia zákona č. 307/2016 Z. z. je pritom založená na tom, že rozhodnúť o odpore podanom oneskorene môže jedine súd v upomínacom konaní“
   *Poznámka:* Najvyšší súd tu posudzoval postúpenie veci z upomínacieho konania bez toho, aby upomínací súd preskúmal včasnosť odporu.
+
+**Odsek 1 písm. d). Kontrola podmienok pri sťažnosti proti odmietnutiu odporu.** Okresný súd odmietol odpor pre chýbajúce vecné odôvodnenie. Na svoju obranu uviedol, že spotrebiteľ nekonkretizoval neprijateľnú podmienku a nemohol dopĺňať námietky až v sťažnosti. Ústavný súd v spojení s § 15 ods. 1 a § 161 ods. 1 Civilného sporového poriadku vysvetlil, že povinnosť súdu skúmať neprijateľné podmienky trvala počas celého konania bez ohľadu na iniciatívu spotrebiteľa. Pre nedostatočné odôvodnenie zrušil uznesenie o sťažnosti a vec vrátil okresnému súdu. O samotnej pohľadávke nerozhodol.
+
+*ÚS SR, nález z 18. apríla 2024, [III. ÚS 42/2024-38](https://www.ustavnysud.sk/docDownload/0bb68349-5992-4e6a-88ad-c5d1a000831b), ECLI:SK:USSR:2024:3.US.42.2024.2, výroky 1 a 2 a body 4, 20 až 22 a 30 až 34.*
+
+**Odsek 1 písm. c). Tvrdené technické problémy.** V inej veci žalovaný podal odpor elektronicky mimo určeného formulára. Okresný súd neprijal jeho vysvetlenie o problémoch portálu, lebo ho nedoložil. Ústavný súd rozlíšil posúdenie takto podaného odporu od prípadného odpustenia zmeškania lehoty. Preukázané technické problémy mohli byť dôvodom na vyhovenie žiadosti o odpustenie, žalovaný ju však nepodal. Ústavný súd odmietol sťažnosť proti rozhodnutiu, ktorým okresný súd potvrdil odmietnutie odporu.
+
+*ÚS SR, uznesenie z 3. septembra 2024, [I. ÚS 490/2024-12](https://www.ustavnysud.sk/docDownload/a0276015-487d-440b-a4f7-4c2d36687746), ECLI:SK:USSR:2024:1.US.490.2024.1, výrok a body 26 až 32 a 37 až 39.*
+
+**Odsek 1 písm. c). Dva skoršie nálezy a ich neskoršie hodnotenie.** V prvej veci žalovaný podal autorizovaný elektronický odpor mimo určeného elektronického formulára. Ústavný súd vytkol okresnému súdu, že pri doslovnom výklade nezohľadnil účel zrýchleného konania ani zrejmú vôľu žalovaného brániť sa. Uznesenie okresného súdu zrušil a vec mu vrátil.
+
+*ÚS SR, nález z 30. marca 2021, [III. ÚS 380/2020-34](https://www.ustavnysud.sk/docDownload/17f14f3d-962b-4225-9985-5f09ec67b0a3), ECLI:SK:USSR:2021:3.US.380.2020.1, výroky 1 a 2 a body 5, 29 až 32.*
+
+V druhej veci bol portál eŽaloby nefunkčný. Žalovaný použil predpísané tlačivo, elektronické podanie autorizoval a odoslal sken. Za týchto okolností ústavný súd pripustil, aby sken nahradil automatizovane vyplnený formulár. Aj tu uznesenie okresného súdu zrušil a vec vrátil. Rozhodujúci rozdiel oproti veci I. ÚS 490/2024 spočíval aj v tom, že tam tvrdené technické problémy zostali nedoložené.
+
+*ÚS SR, nález z 15. júna 2021, [I. ÚS 484/2020-50](https://www.ustavnysud.sk/docDownload/9c75404d-23e5-4069-8987-36d6d08e85d1), ECLI:SK:USSR:2021:1.US.484.2020.1, výroky 1 a 2 a body 35 až 40.*
+
+V roku 2026 štvrtý senát výslovne označil oba nálezy z roku 2021 za ojedinelé vzhľadom na neskorší vývoj rozhodovacej praxe. Sťažnosť založenú na odkaze na prvý z nich odmietol. Z týchto nálezov preto nemožno vyvodiť všeobecnú možnosť nahradiť predpísaný elektronický formulár iným podaním.
+
+*ÚS SR, uznesenie z 29. júla 2026, [IV. ÚS 423/2026-9](https://www.ustavnysud.sk/docDownload/070def40-c6e7-418a-aae0-239298bc649d), ECLI:SK:USSR:2026:4.US.423.2026.1, výrok a body 8 až 10.*
 
 ### § 13 — Žiadosť o povolenie plnenia v splátkach
 
